@@ -1,0 +1,14 @@
+#main-id {
+    text-align: center;
+    font-size: 25px;
+    color: blue;
+}
+.highlight {
+    color: brown;
+    text-transform: capitalize;
+    line-height: normal;
+    font-weight: 100;
+}
+body {
+    background-color: yellow;
+}
